@@ -1,0 +1,21 @@
+project: pitx2_cornea_rnaseq
+species: Mus musculus
+genome: mm10
+primary_model: "~ sex + genotype + sex:genotype"
+reference_levels:
+  sex: female
+  genotype: control
+prefilter:
+  min_reads: 10
+  min_samples: 5
+strict_de:
+  alpha: 0.05
+  abs_log2fc: 1.0
+kegg:
+  gmt_url: "https://ziemann-lab.net/public/msigdb_mouse/mouse_msigdb_kegg_2022-02-16.gmt"
+  min_size: 10
+  max_size: 500
+  permutations: 1000
+  ora_fdr: 0.05
+  gsea_fdr_exploratory: 0.25
+random_seed: 20260714

@@ -1,0 +1,20 @@
+# Raw and derived data are not tracked by default.
+data/raw/*
+!data/raw/README.md
+data/processed/*
+results/*
+!results/.gitkeep
+!results/qc/.gitkeep
+!results/de/.gitkeep
+!results/figures/.gitkeep
+!results/kegg/.gitkeep
+!results/tables/.gitkeep
+*.log
+*.tmp
+*.pkl
+*.h5ad
+__pycache__/
+.ipynb_checkpoints/
+.DS_Store
+.env
+.venv/

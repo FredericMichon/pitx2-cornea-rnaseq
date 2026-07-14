@@ -1,0 +1,41 @@
+sample	tissue	sex	genotype	file	read_count_column	paired_tissues_pooled	notes
+M_137_ctrl	cornea	male	control	Read counts Male control_cornea.xlsx	M_137_ctrl Read Count	bilateral corneas	Male control cornea replicate
+M_59_ctrl	cornea	male	control	Read counts Male control_cornea.xlsx	M_59_ctrl Read Count	bilateral corneas	Male control cornea replicate
+M_78_ctrl	cornea	male	control	Read counts Male control_cornea.xlsx	M_78_ctrl Read Count	bilateral corneas	Male control cornea replicate
+M_79_ctrl	cornea	male	control	Read counts Male control_cornea.xlsx	M_79_ctrl Read Count	bilateral corneas	Male control cornea replicate
+M_85_ctrl	cornea	male	control	Read counts Male control_cornea.xlsx	M_85_ctrl Read Count	bilateral corneas	Male control cornea replicate
+F_82_ctrl	cornea	female	control	Read counts Female control_cornea.xlsx	F_82_ctrl Read Count	bilateral corneas	Female control cornea replicate
+F_83_ctrl	cornea	female	control	Read counts Female control_cornea.xlsx	F_83_ctrl Read Count	bilateral corneas	Female control cornea replicate
+F_86_ctrl	cornea	female	control	Read counts Female control_cornea.xlsx	F_86_ctrl Read Count	bilateral corneas	Female control cornea replicate
+F_87_ctrl	cornea	female	control	Read counts Female control_cornea.xlsx	F_87_ctrl Read Count	bilateral corneas	Female control cornea replicate
+F_88_ctrl	cornea	female	control	Read counts Female control_cornea.xlsx	F_88_ctrl Read Count	bilateral corneas	Female control cornea replicate
+M_170_mut	cornea	male	mutant	Read counts Male Mutant_cornea.xlsx	M_170_mut Read Count	bilateral corneas	Male mutant cornea replicate
+M_194_mut	cornea	male	mutant	Read counts Male Mutant_cornea.xlsx	M_194_mut Read Count	bilateral corneas	Male mutant cornea replicate
+M_91_mut	cornea	male	mutant	Read counts Male Mutant_cornea.xlsx	M_91_mut Read Count	bilateral corneas	Male mutant cornea replicate
+M_98_mut	cornea	male	mutant	Read counts Male Mutant_cornea.xlsx	M_98_mut Read Count	bilateral corneas	Male mutant cornea replicate
+M_66_mut	cornea	male	mutant	Read counts Male Mutant_cornea.xlsx	M_66_mut Read Count	bilateral corneas	Male mutant cornea replicate
+F_94_mut	cornea	female	mutant	Read counts Female Mutant_cornea.xlsx	F_94_mut Read Count	bilateral corneas	Female mutant cornea replicate
+F_95_mut	cornea	female	mutant	Read counts Female Mutant_cornea.xlsx	F_95_mut Read Count	bilateral corneas	Female mutant cornea replicate
+F_96_mut	cornea	female	mutant	Read counts Female Mutant_cornea.xlsx	F_96_mut Read Count	bilateral corneas	Female mutant cornea replicate
+F_97_mut	cornea	female	mutant	Read counts Female Mutant_cornea.xlsx	F_97_mut Read Count	bilateral corneas	Female mutant cornea replicate
+F_68_mut	cornea	female	mutant	Read counts Female Mutant_cornea.xlsx	F_68_mut Read Count	bilateral corneas	Female mutant cornea replicate
+TG_M_137_CTRLA	trigeminal_ganglion	male	control	Read counts Male control_trigeminal ganglia.xlsx	TG_M_137_CTRLA Read Count	bilateral trigeminal ganglia	Male control TG replicate
+TG_M_78_CTRLA	trigeminal_ganglion	male	control	Read counts Male control_trigeminal ganglia.xlsx	TG_M_78_CTRLA Read Count	bilateral trigeminal ganglia	Male control TG replicate
+TG_M_79_CTRLA	trigeminal_ganglion	male	control	Read counts Male control_trigeminal ganglia.xlsx	TG_M_79_CTRLA Read Count	bilateral trigeminal ganglia	Male control TG replicate
+TG_M_84_CTRLA	trigeminal_ganglion	male	control	Read counts Male control_trigeminal ganglia.xlsx	TG_M_84_CTRLA Read Count	bilateral trigeminal ganglia	Male control TG replicate
+TG_M_85_CTRLA	trigeminal_ganglion	male	control	Read counts Male control_trigeminal ganglia.xlsx	TG_M_85_CTRLA Read Count	bilateral trigeminal ganglia	Male control TG replicate
+TG_F_82_CTRLA	trigeminal_ganglion	female	control	Read counts Female control_trigeminal ganglia.xlsx	TG_F_82_CTRLA Read Count	bilateral trigeminal ganglia	Female control TG replicate
+TG_F_83_CTRLA	trigeminal_ganglion	female	control	Read counts Female control_trigeminal ganglia.xlsx	TG_F_83_CTRLA Read Count	bilateral trigeminal ganglia	Female control TG replicate
+TG_F_86_CTRLA	trigeminal_ganglion	female	control	Read counts Female control_trigeminal ganglia.xlsx	TG_F_86_CTRLA Read Count	bilateral trigeminal ganglia	Female control TG replicate
+TG_F_87_CTRLA	trigeminal_ganglion	female	control	Read counts Female control_trigeminal ganglia.xlsx	TG_F_87_CTRLA Read Count	bilateral trigeminal ganglia	Female control TG replicate
+TG_F_88_CTRLA	trigeminal_ganglion	female	control	Read counts Female control_trigeminal ganglia.xlsx	TG_F_88_CTRLA Read Count	bilateral trigeminal ganglia	Female control TG replicate
+TG_M_170_MutA	trigeminal_ganglion	male	mutant	Read counts Male mutant_trigeminal ganglia.xlsx	TG_M_170_MutA Read Count	bilateral trigeminal ganglia	Male mutant TG replicate
+TG_M_194_MutA	trigeminal_ganglion	male	mutant	Read counts Male mutant_trigeminal ganglia.xlsx	TG_M_194_MutA Read Count	bilateral trigeminal ganglia	Male mutant TG replicate
+TG_M_90_MutA	trigeminal_ganglion	male	mutant	Read counts Male mutant_trigeminal ganglia.xlsx	TG_M_90_MutA Read Count	bilateral trigeminal ganglia	Male mutant TG replicate
+TG_M_91_MutA	trigeminal_ganglion	male	mutant	Read counts Male mutant_trigeminal ganglia.xlsx	TG_M_91_MutA Read Count	bilateral trigeminal ganglia	Male mutant TG replicate
+TG_M_98_MutA	trigeminal_ganglion	male	mutant	Read counts Male mutant_trigeminal ganglia.xlsx	TG_M_98_MutA Read Count	bilateral trigeminal ganglia	Male mutant TG replicate
+TG_F_94_MutA	trigeminal_ganglion	female	mutant	Read counts Female mutant_trigeminal ganglia.xlsx	TG_F_94_MutA Read Count	bilateral trigeminal ganglia	Female mutant TG replicate
+TG_F_95_MutA	trigeminal_ganglion	female	mutant	Read counts Female mutant_trigeminal ganglia.xlsx	TG_F_95_MutA Read Count	bilateral trigeminal ganglia	Female mutant TG replicate
+TG_F_96_MutA	trigeminal_ganglion	female	mutant	Read counts Female mutant_trigeminal ganglia.xlsx	TG_F_96_MutA Read Count	bilateral trigeminal ganglia	Female mutant TG replicate
+TG_F_97_MutA	trigeminal_ganglion	female	mutant	Read counts Female mutant_trigeminal ganglia.xlsx	TG_F_97_MutA Read Count	bilateral trigeminal ganglia	Female mutant TG replicate
+TG_F_99_MutA	trigeminal_ganglion	female	mutant	Read counts Female mutant_trigeminal ganglia.xlsx	TG_F_99_MutA Read Count	bilateral trigeminal ganglia	Female mutant TG replicate

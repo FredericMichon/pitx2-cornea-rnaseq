@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the associated manuscript and this repository."
+title: "Reproducible RNA-seq analysis for Pitx2-associated developmental glaucoma and corneal denervation"
+type: software
+authors:
+  - family-names: Sarkis
+    given-names: Solange
+  - family-names: Dumon
+    given-names: Luna
+  - family-names: Michon
+    given-names: Frederic
+repository-code: "https://github.com/USERNAME/pitx2-cornea-rnaseq"
+license: MIT
+version: "1.0.0"
+date-released: "2026-07-14"
+keywords:
+  - RNA-seq
+  - PyDESeq2
+  - cornea
+  - developmental glaucoma
+  - Pitx2
+  - trigeminal ganglion
+abstract: "Code to reproduce the bulk RNA-seq quality control, differential-expression, effect-size diagnostics and KEGG analyses reported for Pitx2-associated developmental glaucoma."

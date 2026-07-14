@@ -1,0 +1,16 @@
+{
+  "@context": "https://doi.org/10.5063/schema/codemeta-2.0",
+  "@type": "SoftwareSourceCode",
+  "name": "pitx2-cornea-rnaseq",
+  "description": "Reproducible RNA-seq analysis scripts for Pitx2-associated developmental glaucoma, progressive corneal denervation, and female-predominant corneal remodeling.",
+  "codeRepository": "https://github.com/USERNAME/pitx2-cornea-rnaseq",
+  "license": "https://spdx.org/licenses/MIT",
+  "programmingLanguage": "Python",
+  "softwareRequirements": ["Python >=3.10", "PyDESeq2 0.5.4", "pandas", "numpy", "scipy", "matplotlib", "gseapy"],
+  "author": [
+    {"@type": "Person", "givenName": "Solange", "familyName": "Sarkis"},
+    {"@type": "Person", "givenName": "Frederic", "familyName": "Michon"}
+  ],
+  "datePublished": "2026-07-14",
+  "version": "1.0.0"
+}
